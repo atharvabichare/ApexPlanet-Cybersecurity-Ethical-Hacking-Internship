@@ -1,0 +1,38 @@
+LINUX CHEAT SHEET 
+1. NAVIGATION COMMANDS
+pwd          - Shows current directory
+ls           - Lists files and folders
+ls -la       - Lists all files with details
+cd folder    - Opens a folder
+cd ..        - Goes one directory back
+clear        - Clears terminal
+
+2. FILE MANAGEMENT
+mkdir test           - Creates a folder
+touch file.txt       - Creates a new file
+cat file.txt         - Displays file content
+cp file.txt copy.txt - Copies a file
+mv file.txt new.txt  - Renames a file
+rm file.txt          - Deletes a file
+
+3. SYSTEM COMMANDS
+whoami       - Shows current username
+uname -a     - Shows system information
+date         - Shows date and time
+free -h      - Shows RAM usage
+df -h        - Shows disk space
+top          - Shows running processes
+
+4. NETWORKING COMMANDS
+ip addr             - Shows IP addresses
+ping IP             - Tests network connectivity
+ifconfig            - Shows network configuration
+netstat -tuln       - Shows listening ports
+curl URL            - Sends an HTTP request
+traceroute domain   - Shows network route
+
+5. PACKAGE MANAGEMENT
+sudo apt update         - Updates package lists
+sudo apt upgrade        - Upgrades installed packages
+sudo apt install nmap   - Installs Nmap
+dpkg -l                 - Lists installed packages
