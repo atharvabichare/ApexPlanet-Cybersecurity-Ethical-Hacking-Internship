@@ -1,0 +1,32 @@
+WIRESHARK NOTES 
+INTRODUCTION
+Wireshark is a network protocol analyser used to capture and inspect network packets.
+
+PRACTICAL SETUP
+Machine: Kali Linux
+Interface: eth1 (Host-Only Network)
+Target: Metasploitable2
+Kali IP: 192.168.56.11
+Target IP: 192.168.56.10
+
+ICMP PACKET ANALYSIS
+Filter:
+icmp
+Command Used:
+ping -c 4 192.168.56.10
+
+Observations:
+ Captured ICMP Echo Request packets.
+ Captured ICMP Echo Reply packets.
+ Confirmed successful communication between both machines.
+
+TCP/HTTP PACKET ANALYSIS
+Filter:
+tcp.port == 80
+Command Used:
+curl -v http://192.168.56.10
+
+Observations:
+ Captured TCP communication on port 80.
+ Observed an HTTP GET request.
+ Received HTTP 200 OK response from the Apache server.
