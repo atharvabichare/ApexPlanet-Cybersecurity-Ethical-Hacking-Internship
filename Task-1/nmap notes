@@ -1,0 +1,20 @@
+NMAP NOTES 
+INTRODUCTION
+Nmap is a network scanning tool used to discover devices, identify open ports and detect running services.
+
+COMMANDS PRACTISED
+Basic Scan:
+ nmap -n 192.168.56.10
+ Use to: Scans the target for open ports. The -n option disables DNS resolution.
+Service Version Detection:
+ nmap -n -sV 192.168.56.10
+ Use to: Identifies running services and their versions.
+OS Detection:
+ sudo nmap -n -O 192.168.56.10
+ Use to: Attempts to identify the target operating system.
+Aggressive Scan:
+ sudo nmap -n -A 192.168.56.10
+ Use to: Collects additional information about services, OS and network details.
+
+Target IP: 192.168.56.10
+Scanning Machine: Kali Linux (192.168.56.11)
